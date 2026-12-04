@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Portal</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f6f9;
+      color: #222;
+    }
+    header {
+      background-color: black;
+      color: white;
+      padding: 15px 20px;
+    }
+    nav a {
+      color: white;
+      margin-right: 15px;
+      text-decoration: none;
+    }
+    .container {
+      padding: 20px;
+    }
+    .box {
+      background: white;
+      padding: 15px;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+    }
+    button {
+      background-color: black;
+      color: white;
+      border: none;
+      padding: 8px 14px;
+      cursor: pointer;
+    }
+    .msg {
+      background-color: #e6f4ea;
+      color: #137333;
+      padding: 10px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>College Student Portal</h2>
+    <nav>
+      <a href="#notices">Notices</a>
+      <a href="#leave">Leave Request</a>
+      <a href="#feedback">Feedback</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="box" id="notices">
+      <h3>Latest Notices</h3>
+      <p>Mid-semester practical schedule is out. Check your lab group.</p>
+      <button type="button">View All Notices</button>
+    </div>
+
+    <div class="box" id="leave">
+      <h3>Leave Request</h3>
+      <form>
+        <label>Reason:</label><br>
+        <input type="text" placeholder="Enter reason"><br><br>
+        <label>Days:</label><br>
+        <input type="number" min="1" max="10"><br><br>
+        <button type="submit">Submit Request</button>
+      </form>
+      <div class="msg">Status: No pending leave requests.</div>
+    </div>
+
+    <div class="box" id="feedback">
+      <h3>Portal Feedback</h3>
+      <form>
+        <label>Your Message:</label><br>
+        <textarea rows="3" cols="35" placeholder="Write feedback..."></textarea><br><br>
+        <button type="submit">Send Feedback</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
