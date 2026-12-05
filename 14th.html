@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hostel Canteen Menu</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #fffaf0;
+    }
+    h1 {
+      text-align: center;
+    }
+    .menu-container {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+    .item {
+      flex: 1 1 200px;
+      max-width: 240px;
+      background: white;
+      border: 1px solid #ddd;
+      padding: 14px;
+      text-align: center;
+    }
+    .price {
+      font-weight: bold;
+      color: #c2410c;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Canteen Menu</h1>
+  <div class="menu-container">
+    <div class="item">
+      <h3>Veg Sandwich</h3>
+      <p>Grilled bread with veggies and chutney.</p>
+      <div class="price">₹40</div>
+    </div>
+    <div class="item">
+      <h3>Masala Maggi</h3>
+      <p>Hot noodles with spices and peas.</p>
+      <div class="price">₹35</div>
+    </div>
+    <div class="item">
+      <h3>Cold Coffee</h3>
+      <p>Chilled coffee blended with milk and sugar.</p>
+      <div class="price">₹50</div>
+    </div>
+    <div class="item">
+      <h3>Samosa Plate</h3>
+      <p>Two crispy samosas served with sauce.</p>
+      <div class="price">₹30</div>
+    </div>
+  </div>
+</body>
+</html>
