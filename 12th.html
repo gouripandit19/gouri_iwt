@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile - CSS Selectors</title>
+  <style>
+    /* Element selector (inheritance applies to child elements) */
+    body {
+      font-family: Arial, sans-serif;
+      color: #333333;
+      margin: 20px;
+    }
+
+    /* Class selector */
+    .badge {
+      background-color: #e0e7ff;
+      color: #1e40af;
+      padding: 4px 8px;
+    }
+
+    /* ID selector (higher specificity than class and element) */
+    #student-name {
+      color: #b91c1c;
+    }
+
+    /* Attribute selector */
+    input[type="text"] {
+      border: 1px solid #555;
+      padding: 5px;
+    }
+
+    /* Combined (descendant) selector */
+    .card p {
+      font-size: 15px;
+    }
+
+    /* Specificity example: element vs class */
+    p.note {
+      color: green;
+    }
+    p {
+      color: black;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1 id="student-name">Ananya Verma</h1>
+    <span class="badge">B.Tech CSE - Sem 1</span>
+    <p>This text inherits font and base color from body.</p>
+    <p class="note">This note is green because p.note has higher specificity than p.</p>
+    <label>Update Nickname:</label>
+    <input type="text" value="Anu">
+  </div>
+</body>
+</html>
