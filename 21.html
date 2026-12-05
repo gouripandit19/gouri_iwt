@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Fest - Optimized</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 15px;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .gallery img {
+      width: 300px;
+      max-width: 100%;
+      height: auto;
+    }
+    video {
+      max-width: 100%;
+      height: auto;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Annual Cultural Fest</h1>
+  <p>Tested on Chrome and Edge across desktop, tablet, and mobile views in DevTools.</p>
+
+  <div class="gallery">
+    <!-- Compressed images and added lazy loading for faster initial page load -->
+    <img src="stage-small.jpg" alt="Main stage setup" loading="lazy">
+    <img src="music-small.jpg" alt="Evening band performance" loading="lazy">
+  </div>
+
+  <!-- preload="metadata" avoids downloading the full video before the user plays it -->
+  <video controls preload="metadata" width="480">
+    <source src="fest-promo.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</body>
+</html>
