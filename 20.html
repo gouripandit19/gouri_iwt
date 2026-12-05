@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fixed College Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    .menu a {
+      margin-right: 12px;
+      text-decoration: none;
+      color: #1d4ed8;
+    }
+    .box {
+      border: 1px solid #ccc;
+      padding: 15px;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <h1>College Notice Board</h1>
+
+  <!-- Fixed broken href (#about instead of empty/wrong path) and closed tags properly -->
+  <div class="menu">
+    <a href="#about">About</a>
+    <a href="#schedule">Schedule</a>
+  </div>
+
+  <div class="box" id="about">
+    <h2>About Department</h2>
+    <p>Welcome to the Computer Science first-year page.</p>
+  </div>
+
+  <div class="box" id="schedule">
+    <h2>Lab Schedule</h2>
+    <p>Practical sessions run Monday to Friday.</p>
+  </div>
+
+  <!-- Steps used:
+       1. Opened DevTools (F12) -> Elements & Console to spot unclosed tags, bad CSS property values, and broken links.
+       2. Fixed href links and CSS syntax in the file.
+       3. Checked markup with W3C HTML Validator and CSS Validator with zero errors. -->
+</body>
+</html>
