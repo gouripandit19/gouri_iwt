@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pseudo-Classes and Pseudo-Elements</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+    }
+    a:link {
+      color: blue;
+    }
+    a:visited {
+      color: purple;
+    }
+    a:hover {
+      color: red;
+    }
+    button:hover {
+      background-color: #1d4ed8;
+      color: white;
+    }
+    li:first-child {
+      font-weight: bold;
+    }
+    h2::before {
+      content: "★ ";
+      color: orange;
+    }
+    .external::after {
+      content: " [Link]";
+      font-size: 12px;
+      color: gray;
+    }
+  </style>
+</head>
+<body>
+  <h2>Top Subjects</h2>
+  <ul>
+    <li>C Programming</li>
+    <li>Web Designing</li>
+    <li>Mathematics</li>
+  </ul>
+
+  <p>
+    Visit <a class="external" href="https://example.com">College Site</a> for updates.
+  </p>
+  <button type="button">Click Me</button>
+</body>
+</html>
